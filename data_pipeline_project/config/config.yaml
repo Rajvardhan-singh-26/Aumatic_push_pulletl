@@ -1,0 +1,19 @@
+database:
+  type: mysql   # options: mysql / s3 / local
+
+mysql:
+  host: localhost
+  user: root
+  password: "your_mysql_password"
+  database: ecommerce
+aws:
+  access_key: "your_aws_access_key"
+  secret_key: "your_aws_secret_key"
+  region: "ap-south-1"
+
+s3:
+  bucket: "e-commerce-ass1"
+  raw_folder: "Rawdata/"
+  cleaned_folder: "clean-data/"
+  cdc_folder: "Historical/"
+  logs_folder: "logs/"
