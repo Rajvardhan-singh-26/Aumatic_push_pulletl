@@ -45,9 +45,9 @@ This project implements a **Push-Pull ETL (Extract, Transform, Load) pipeline** 
             ▼
    ┌─────────────────────────┐
    │ Data Cleaning (Pandas)  │
-   │ - Remove nulls          │
+   │                         │
    │ - Handle duplicates     │
-   │ - Type conversion       │
+   │                         │
    └──────┬──────────────────┘
           │
           ▼
